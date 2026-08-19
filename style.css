@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body {
+    font-size: 20px;
+}
+
+.regioes {
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 5px;
+}
+
+.estadosPopulosos {
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 5px;
+}
