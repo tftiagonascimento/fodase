@@ -8,6 +8,12 @@ body {
     font-size: 20px;
 }
 
+.titulo {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
 .regioes {
     border: 3px solid black;
     border-radius: 10px;
