@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        body {
+            background-image: url(caverao.jpg);
+            color: black;
+            font: normal 1.2em Arial, Helvetica, sans-serif;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: darkgray;
+            border-radius: 15px;
+            margin: auto auto;
+            padding: 15px;
+            max-width: 350px;
+            width: 100%;
+        }
+
+        h1 {
+            margin: 25px;
+            padding: 5px;
+            text-align: center;
+        }
+
+        input {
+            border: none;
+            border-radius: 5px;
+            margin: 5px;
+            padding: 7px;
+            max-width: 240px;
+            width: 100%;
+            max-height: 40px;
+            height: 100%;
+        }
+
+        input[type="button" i] {
+            max-width: 150px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1>Faça seu cadastro ou login para continuar</h1>
+    <form action="">
+        <h2>Login</h2>
+        <input type="text" placeholder="E-mail">
+        <input type="text" placeholder="Senha">
+        <input type="button" value="Esqueci minha senha">
+        <input type="button" value="Cadastrar-se">
+    </form>
+</body>
+</html>
